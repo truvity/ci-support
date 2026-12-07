@@ -2,8 +2,8 @@
   "lockfile_version": "1",
   "packages": {
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
-      "last_modified": "2026-11-29T13:33:18Z",
-      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea?lastModified=1795959198"
+      "last_modified": "2026-12-01T11:01:33Z",
+      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230?lastModified=1796122893"
     },
     "go@1.27.0": {
       "last_modified": "2026-09-04T02:50:00Z",
@@ -327,8 +327,8 @@
       }
     },
     "yq-go@4.54.1": {
-      "last_modified": "2026-11-28T20:25:06Z",
-      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#yq-go",
+      "last_modified": "2026-12-01T11:01:33Z",
+      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230#yq-go",
       "source": "devbox-search",
       "version": "4.54.1",
       "systems": {
@@ -336,31 +336,31 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/hdrg757ywzxhrq7xs5b8ybi5cv880z48-yq-go-4.54.1",
+              "path": "/nix/store/q8zq69fd2i373szj0k3zksprgsxlnc07-yq-go-4.54.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/hdrg757ywzxhrq7xs5b8ybi5cv880z48-yq-go-4.54.1"
+          "store_path": "/nix/store/q8zq69fd2i373szj0k3zksprgsxlnc07-yq-go-4.54.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1ql6k121w0p8dw73vc83d5vnp64722l2-yq-go-4.54.1",
+              "path": "/nix/store/ag69vcdd2237zikjjglkdry81bi5zfhg-yq-go-4.54.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/1ql6k121w0p8dw73vc83d5vnp64722l2-yq-go-4.54.1"
+          "store_path": "/nix/store/ag69vcdd2237zikjjglkdry81bi5zfhg-yq-go-4.54.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/a792cc98scr6n0j8lkg62nhsxni3pbx7-yq-go-4.54.1",
+              "path": "/nix/store/d85m0f9bizhgn2cp3smldfg516wdiink-yq-go-4.54.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/a792cc98scr6n0j8lkg62nhsxni3pbx7-yq-go-4.54.1"
+          "store_path": "/nix/store/d85m0f9bizhgn2cp3smldfg516wdiink-yq-go-4.54.1"
         }
       }
     }
