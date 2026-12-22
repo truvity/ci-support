@@ -3,7 +3,7 @@
 Tags `vX.Y.Z` version the repository: charts, images and tools are released
 together under one version.
 
-## Unreleased
+## v1.7.1
 
 - **Security: BuildKit v0.35.2 (was v0.33.0) and RootlessKit v3.4.0 (was v3.0.1) on the on-demand builders.** The old pair carried 53 critical or high vulnerabilities with a fix available, most of them in the Go standard library and `golang.org/x/crypto` the binaries were built with; 7 high ones are left, none critical. RootlessKit is newer than the v3.2.0 that BuildKit v0.35.2 is built with, because v3.2.0 still has 13. The daemon's configuration, unit and flags are unchanged. The user-data of every on-demand builder changes, which **replaces the builder instances** at the next deploy (the cache volume is retained).
 
