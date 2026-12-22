@@ -139,7 +139,7 @@ func TestModuleHasNoLifecycleAndRenders(t *testing.T) {
 	}
 
 	for _, want := range []string{
-		"buildkit-v0.33.0.linux-arm64.tar.gz", "rootlesskit-aarch64.tar.gz", "user.max_user_namespaces = 63359",
+		"buildkit-v0.35.2.linux-arm64.tar.gz", "rootlesskit-aarch64.tar.gz", "user.max_user_namespaces = 63359",
 		"systemctl enable --now 'buildkit-imds-guard.service'", "buildkitd.service"} {
 		if !strings.Contains(r.CloudConfig, want) {
 			t.Errorf("user-data lacks %s", want)

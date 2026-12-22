@@ -34,10 +34,11 @@ import (
 // changes the rendered user-data, so the boxes roll.
 const (
 	// BuildKitVersion matches the in-cluster builders' moby/buildkit image.
-	BuildKitVersion = "v0.33.0"
-	// RootlessKitVersion is the one moby/buildkit's Dockerfile pins for
-	// that release.
-	RootlessKitVersion = "v3.0.1"
+	BuildKitVersion = "v0.35.2"
+	// RootlessKitVersion is at least the one moby/buildkit's Dockerfile pins
+	// for that release (v3.2.0), and newer where that one carries fixable
+	// critical or high vulnerabilities.
+	RootlessKitVersion = "v3.4.0"
 )
 
 // Paths and names on the machine.
@@ -67,21 +68,21 @@ var (
 	BuildKitRelease = map[string]bootstrap.Source{
 		"amd64": {
 			URL:    "https://github.com/moby/buildkit/releases/download/" + BuildKitVersion + "/buildkit-" + BuildKitVersion + ".linux-amd64.tar.gz",
-			SHA256: "b6242896d343100808dcbe37565caf381e0a444a6a83d7255926bb1519248ead",
+			SHA256: "4c4f173e211d644cc02b04f6af5701d570888edcc28509e2b2835fa1cff49b67",
 		},
 		"arm64": {
 			URL:    "https://github.com/moby/buildkit/releases/download/" + BuildKitVersion + "/buildkit-" + BuildKitVersion + ".linux-arm64.tar.gz",
-			SHA256: "e5acfb5929f967fde3b925ddb39f79fd481a0e96774c641fab3a0e83950d7bfa",
+			SHA256: "57def7822b3159b49843bcce41adde80f5622d0f28352acd5779a082b6ab9eb1",
 		},
 	}
 	RootlessKitRelease = map[string]bootstrap.Source{
 		"amd64": {
 			URL:    "https://github.com/rootless-containers/rootlesskit/releases/download/" + RootlessKitVersion + "/rootlesskit-x86_64.tar.gz",
-			SHA256: "0850aa446151dfbdca15ed228ff0151751792cb5a99260b9a6738e1b490cc37b",
+			SHA256: "1a0a0f65c557f0a4af408e2843b9d6ffbef7a14b31b97e8a0d1c42a8339a736a",
 		},
 		"arm64": {
 			URL:    "https://github.com/rootless-containers/rootlesskit/releases/download/" + RootlessKitVersion + "/rootlesskit-aarch64.tar.gz",
-			SHA256: "fdd9d2aa12bb8914081dfe1cd129c5a6a06cf1f80c732713f905a92c07b9b45c",
+			SHA256: "024c5ec14d5f90d1db5afc0498c0bad6aa7fa66d5a5b02d30608f6b01e448e4a",
 		},
 	}
 )
