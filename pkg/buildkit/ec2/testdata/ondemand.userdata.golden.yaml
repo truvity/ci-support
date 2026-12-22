@@ -578,7 +578,7 @@ runcmd:
   - - bash
     - -ec
     - |
-      # binary buildkit v0.33.0
+      # binary buildkit v0.35.2
       bs_die() {
         echo "bootstrap: $1" >&2
         exit 1
@@ -589,9 +589,9 @@ runcmd:
         *) bs_die "unsupported architecture $(uname -m)" ;;
       esac
       case "$arch" in
-        amd64) url='https://github.com/moby/buildkit/releases/download/v0.33.0/buildkit-v0.33.0.linux-amd64.tar.gz' sum='b6242896d343100808dcbe37565caf381e0a444a6a83d7255926bb1519248ead' ;;
-        arm64) url='https://github.com/moby/buildkit/releases/download/v0.33.0/buildkit-v0.33.0.linux-arm64.tar.gz' sum='e5acfb5929f967fde3b925ddb39f79fd481a0e96774c641fab3a0e83950d7bfa' ;;
-        *) bs_die 'no build of buildkit v0.33.0 for this architecture' ;;
+        amd64) url='https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.linux-amd64.tar.gz' sum='4c4f173e211d644cc02b04f6af5701d570888edcc28509e2b2835fa1cff49b67' ;;
+        arm64) url='https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.linux-arm64.tar.gz' sum='57def7822b3159b49843bcce41adde80f5622d0f28352acd5779a082b6ab9eb1' ;;
+        *) bs_die 'no build of buildkit v0.35.2 for this architecture' ;;
       esac
       dest='/usr/local/src/buildkit.tar.gz' mode=0755
       tmp="$(mktemp)" || bs_die "mktemp failed"
@@ -611,7 +611,7 @@ runcmd:
   - - bash
     - -ec
     - |
-      # binary rootlesskit v3.0.1
+      # binary rootlesskit v3.4.0
       bs_die() {
         echo "bootstrap: $1" >&2
         exit 1
@@ -622,9 +622,9 @@ runcmd:
         *) bs_die "unsupported architecture $(uname -m)" ;;
       esac
       case "$arch" in
-        amd64) url='https://github.com/rootless-containers/rootlesskit/releases/download/v3.0.1/rootlesskit-x86_64.tar.gz' sum='0850aa446151dfbdca15ed228ff0151751792cb5a99260b9a6738e1b490cc37b' ;;
-        arm64) url='https://github.com/rootless-containers/rootlesskit/releases/download/v3.0.1/rootlesskit-aarch64.tar.gz' sum='fdd9d2aa12bb8914081dfe1cd129c5a6a06cf1f80c732713f905a92c07b9b45c' ;;
-        *) bs_die 'no build of rootlesskit v3.0.1 for this architecture' ;;
+        amd64) url='https://github.com/rootless-containers/rootlesskit/releases/download/v3.4.0/rootlesskit-x86_64.tar.gz' sum='1a0a0f65c557f0a4af408e2843b9d6ffbef7a14b31b97e8a0d1c42a8339a736a' ;;
+        arm64) url='https://github.com/rootless-containers/rootlesskit/releases/download/v3.4.0/rootlesskit-aarch64.tar.gz' sum='024c5ec14d5f90d1db5afc0498c0bad6aa7fa66d5a5b02d30608f6b01e448e4a' ;;
+        *) bs_die 'no build of rootlesskit v3.4.0 for this architecture' ;;
       esac
       dest='/usr/local/src/rootlesskit.tar.gz' mode=0755
       tmp="$(mktemp)" || bs_die "mktemp failed"

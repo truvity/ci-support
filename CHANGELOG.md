@@ -3,6 +3,10 @@
 Tags `vX.Y.Z` version the repository: charts, images and tools are released
 together under one version.
 
+## Unreleased
+
+- **Security: BuildKit v0.35.2 (was v0.33.0) and RootlessKit v3.4.0 (was v3.0.1) on the on-demand builders.** The old pair carried 53 critical or high vulnerabilities with a fix available, most of them in the Go standard library and `golang.org/x/crypto` the binaries were built with; 7 high ones are left, none critical. RootlessKit is newer than the v3.2.0 that BuildKit v0.35.2 is built with, because v3.2.0 still has 13. The daemon's configuration, unit and flags are unchanged. The user-data of every on-demand builder changes, which **replaces the builder instances** at the next deploy (the cache volume is retained).
+
 ## v1.7.0
 
 - **New: the wake proxy restarts a builder that is running but refuses its BuildKit port.** The proxy is now truvity/asg v0.10.0 (`ec2.WakeProxyVersion` and `WakeProxySHA256` were v0.9.1; `github.com/truvity/asg` moves to v0.10.0). When a wake finds the builder running and its port refusing, and the proxy has seen it refuse for `UnreachableRestartAfter` while it has also run that long since its launch, the proxy stops it and starts it again once it is stopped, with no person needed. At most one restart per wake and per `UnreachableRestartCooldown` per builder, each logged and counted in `wake_proxy_restarts_total{route}`. New `ProxyArgs.UnreachableRestartAfter` (zero: the wake timeout, 180 s) and `ProxyArgs.UnreachableRestartCooldown` (zero: 30 min; at least `UnreachableRestartAfter`). The proxy's rendered config now carries both values, so its user-data changes and the proxy instance is refreshed on the next apply; the builders' user-data does not change.
